@@ -1,23 +1,29 @@
 <div align="center">
 
 <a href="https://github.com/salmanirshad-dev">
-  <img width="100%" src="./assets/hero-banner.svg" alt="Salman Irshad" />
+  <img width="100%" src="./assets/hero-banner.svg?v=2" alt="Salman Irshad" />
 </a>
 
-<img width="100%" src="./assets/tech-stack.svg" alt="Tech Stack" />
+<br/>
+
+<img width="100%" src="./assets/tech-stack.svg?v=2" alt="Tech Stack" />
+
+<br/>
 
 <a href="https://github.com/salmanirshad-dev/Smart-Lamp-Bluetooth-Controller">
-  <img width="49%" src="./assets/project-smart-lamp.svg" alt="Smart Lamp Controller" />
+  <img width="49%" src="./assets/project-smart-lamp.svg?v=2" alt="Smart Lamp Controller" />
 </a>
 <a href="https://github.com/salmanirshad-dev?tab=repositories">
-  <img width="49%" src="./assets/project-water-tank.svg" alt="Water Tank Monitor" />
+  <img width="49%" src="./assets/project-water-tank.svg?v=2" alt="Water Tank Monitor" />
 </a>
 
+<br/>
+
 <a href="https://github.com/salmanirshad-dev/amzet">
-  <img width="49%" src="./assets/project-ai-web.svg" alt="AI Chat & Web" />
+  <img width="49%" src="./assets/project-ai-web.svg?v=2" alt="AI Chat & Web" />
 </a>
 <a href="https://github.com/salmanirshad-dev/contribution-history-test">
-  <img width="49%" src="./assets/project-contrib-exp.svg" alt="Contribution Experiment" />
+  <img width="49%" src="./assets/project-contrib-exp.svg?v=2" alt="Contribution Experiment" />
 </a>
 
 <br/>
@@ -33,7 +39,7 @@
 <br/>
 
 <a href="https://github.com/salmanirshad-dev?tab=repositories">
-  <img width="100%" src="./assets/footer-card.svg" alt="Repositories" />
+  <img width="100%" src="./assets/footer-card.svg?v=2" alt="Repositories" />
 </a>
 
 </div>
