@@ -1,0 +1,73 @@
+<svg width="880" height="260" viewBox="0 0 880 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="880" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b111c"/>
+      <stop offset="55%" stop-color="#0d1420"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 40) rotate(35) scale(340 190)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 220) rotate(160) scale(300 180)">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.35"/>
+    </pattern>
+    <clipPath id="heroClip">
+      <rect x="0.5" y="0.5" width="879" height="259" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="880" height="260" fill="url(#heroBg)"/>
+    <rect width="880" height="260" fill="url(#dotGrid)"/>
+    <rect width="880" height="260" fill="url(#glowCyan)"/>
+    <rect width="880" height="260" fill="url(#glowEmerald)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="259" rx="22" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Status Badge -->
+  <rect x="34" y="28" width="290" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="50" cy="42" r="4" fill="#34d399"/>
+  <text x="62" y="46" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#94a3b8" letter-spacing="0.6">FULL STACK · IOT · APPLIED AI</text>
+
+  <!-- Main Heading -->
+  <text x="34" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.8">Salman Irshad</text>
+  <text x="34" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#38bdf8">@salmanirshad-dev</text>
+  <text x="178" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b">·</text>
+  <text x="190" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8">Developer &amp; Hardware Builder</text>
+
+  <text x="34" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#cbd5e1">Building thoughtful web apps, Android experiences, and</text>
+  <text x="34" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#cbd5e1">Arduino-powered systems that connect code to hardware.</text>
+
+  <!-- Specialty Pills -->
+  <rect x="34" y="198" width="133" height="30" rx="10" fill="#111b2b" stroke="#1e3a5f" stroke-width="1"/>
+  <circle cx="50" cy="213.0" r="3.5" fill="#38bdf8"/>
+  <text x="61" y="217.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#bae6fd">Next.js &amp; Web</text>
+  <rect x="177" y="198" width="147" height="30" rx="10" fill="#0f1f1c" stroke="#1b4332" stroke-width="1"/>
+  <circle cx="193" cy="213.0" r="3.5" fill="#34d399"/>
+  <text x="204" y="217.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#a7f3d0">Jetpack Compose</text>
+  <rect x="334" y="198" width="133" height="30" rx="10" fill="#16182c" stroke="#2e3263" stroke-width="1"/>
+  <circle cx="350" cy="213.0" r="3.5" fill="#818cf8"/>
+  <text x="361" y="217.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#c7d2fe">Arduino &amp; IoT</text>
+
+  <!-- Right Rounded Code Card -->
+  <rect x="502" y="26" width="350" height="208" rx="16" fill="#090d16" stroke="#1e293b" stroke-width="1"/>
+  <rect x="502" y="26" width="350" height="34" rx="16" fill="#0f172a"/>
+  <rect x="502" y="46" width="350" height="14" fill="#0f172a"/>
+  <line x1="502" y1="60" x2="852" y2="60" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="522" cy="43" r="4.5" fill="#f87171" fill-opacity="0.85"/>
+  <circle cx="538" cy="43" r="4.5" fill="#fbbf24" fill-opacity="0.85"/>
+  <circle cx="554" cy="43" r="4.5" fill="#34d399" fill-opacity="0.85"/>
+  <text x="572" y="47" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748b">salman_irshad.hpp</text>
+
+  <text x="520" y="88" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#818cf8">struct <tspan fill="#38bdf8" font-weight="600">Developer</tspan> <tspan fill="#64748b">{</tspan></text>
+  <text x="534" y="114" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#94a3b8">role     = <tspan fill="#34d399">"Full Stack &amp; IoT"</tspan>;</text>
+  <text x="534" y="138" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#94a3b8">focus    = <tspan fill="#34d399">"AI · Arduino · Next.js"</tspan>;</text>
+  <text x="534" y="162" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#94a3b8">hardware = <tspan fill="#34d399">"HC-05 · Sensors · MCU"</tspan>;</text>
+  <text x="534" y="186" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#94a3b8">langs    = <tspan fill="#fbbf24">["C++", "JS", "Py", "Kt"]</tspan>;</text>
+  <text x="520" y="212" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#64748b">};</text>
+</svg>
