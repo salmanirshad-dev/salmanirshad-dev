@@ -1,24 +1,11 @@
-<svg width="880" height="168" viewBox="0 0 880 168" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.5" y="0.5" width="879" height="167" rx="22" fill="#0f0f0f" stroke="#222222" stroke-width="1"/>
-  <rect x="14" y="14" width="852" height="140" rx="16" fill="#202020" stroke="#303030" stroke-width="1"/>
+<svg width="880" height="136" viewBox="0 0 880 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="879" height="135" rx="16" fill="#202020" stroke="#323232" stroke-width="1"/>
 
-  <text x="40" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#f5f5f5" letter-spacing="-0.6">Salman Irshad</text>
-  <text x="40" y="90" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" fill="#a3a3a3">@salmanirshad-dev</text>
+  <text x="32" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#f5f5f5" letter-spacing="-0.6">Salman Irshad</text>
+  <text x="32" y="84" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" fill="#a3a3a3">@salmanirshad-dev</text>
+  <text x="32" y="108" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#737373">C · C++ · IoT · Supabase</text>
 
-  <rect x="40" y="108" width="111" height="28" rx="9" fill="#171717" stroke="#2f2f2f" stroke-width="1"/>
-  <circle cx="56" cy="122.0" r="3.2" fill="#38bdf8"/>
-  <text x="66" y="126.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e5e5e5">Full Stack</text>
-  <rect x="159" y="108" width="132" height="28" rx="9" fill="#171717" stroke="#2f2f2f" stroke-width="1"/>
-  <circle cx="175" cy="122.0" r="3.2" fill="#34d399"/>
-  <text x="185" y="126.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e5e5e5">Arduino / IoT</text>
-  <rect x="299" y="108" width="53" height="28" rx="9" fill="#171717" stroke="#2f2f2f" stroke-width="1"/>
-  <circle cx="315" cy="122.0" r="3.2" fill="#a78bfa"/>
-  <text x="325" y="126.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e5e5e5">AI</text>
-
-  <!-- Minimal right status pill -->
-  <rect x="650" y="42" width="190" height="32" rx="16" fill="#171717" stroke="#2f2f2f" stroke-width="1"/>
-  <circle cx="668" cy="58" r="4" fill="#34d399"/>
-  <text x="680" y="62.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e5e5e5">Open to Collaborate</text>
-
-  <text x="840" y="126" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#737373">C++ · JS · Python · Kotlin</text>
+  <rect x="688" y="50" width="160" height="34" rx="10" fill="#282828" stroke="#383838" stroke-width="1"/>
+  <circle cx="707" cy="67" r="4" fill="#34d399"/>
+  <text x="720" y="71.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#e5e5e5">Open to Build</text>
 </svg>
